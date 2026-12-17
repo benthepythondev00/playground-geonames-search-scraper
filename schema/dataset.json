@@ -1,0 +1,77 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Places",
+      "transformation": {
+        "fields": [
+          "geoname_id",
+          "name",
+          "country_code",
+          "country",
+          "admin1",
+          "latitude",
+          "longitude",
+          "population",
+          "feature_code",
+          "geonames_url",
+          "source",
+          "scraped_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "geoname_id": {
+            "label": "GeoNames ID",
+            "format": "number"
+          },
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "country_code": {
+            "label": "Country Code",
+            "format": "text"
+          },
+          "country": {
+            "label": "Country",
+            "format": "text"
+          },
+          "admin1": {
+            "label": "Admin Area",
+            "format": "text"
+          },
+          "latitude": {
+            "label": "Latitude",
+            "format": "number"
+          },
+          "longitude": {
+            "label": "Longitude",
+            "format": "number"
+          },
+          "population": {
+            "label": "Population",
+            "format": "number"
+          },
+          "feature_code": {
+            "label": "Feature Code",
+            "format": "text"
+          },
+          "geonames_url": {
+            "label": "GeoNames URL",
+            "format": "link"
+          },
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "scraped_at": {
+            "label": "Scraped At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "actor": "benthepythondev/geonames-search-scraper",
+  "id": "FN8b67QZlTMuMGhz7",
+  "build": "1.0.3",
+  "buildId": "9Mum0yjkh7xaAMvTg",
+  "memory": 512,
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.003,
+      "BRONZE": 0.0027,
+      "SILVER": 0.00255,
+      "GOLD": 0.0024
+    }
+  }
+}

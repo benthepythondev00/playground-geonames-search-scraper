@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoNames Search JSON schema explorer for Apify</title>
+<meta name="description" content="Compare three places named Berlin, inspect 17 GeoNames fields, export GeoJSON and build a capped Apify request in Python or cURL. Works offline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23171719' stroke='%237bc0ff' stroke-width='3'/%3E%3Cpath stroke='white' d='M16 4v24M4 16h24'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GeoNames Search JSON schema explorer","applicationCategory":"DeveloperApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"about":{"@type":"SoftwareApplication","name":"Geonames Search Scraper","url":"https://apify.com/benthepythondev/geonames-search-scraper"},"description":"Inspect Berlin place records, convert Apify JSON to GeoJSON and generate capped Python and cURL requests."}
+</script>
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<h1>GeoNames <span>Schema explorer</span></h1>
+<a id="store" href="https://apify.com/benthepythondev/geonames-search-scraper" target="_blank" rel="noopener noreferrer">Open Actor on Apify</a>
+</div></header>
+<main class="wrap">
+<div class="columns">
+<section aria-labelledby="req">
+<h2 id="req">Build a place search</h2>
+<p>Choose a place name and a row limit. Previewing a request is free.</p>
+<div class="inputs">
+<label>Place name<input id="query" value="berlin" autocomplete="off"></label>
+<label>Max results<input id="count" type="number" min="1" max="1000" value="3"></label>
+</div>
+<div class="line"><button id="paste">Import JSON</button><button id="reset">Reset input</button></div>
+<div id="validation" role="status"></div>
+<div id="pricing"><span>Free plan charge cap</span><strong id="cap"></strong></div>
+<p class="small">$0.00005 per start at 512 MB plus $0.003 per saved place. The code sets this cap for one run.</p>
+<div class="tabs" role="group" aria-label="Request format">
+<button data-file="input.json" aria-pressed="true">JSON</button>
+<button data-file="places.py" aria-pressed="false">Python</button>
+<button data-file="places.sh" aria-pressed="false">cURL</button>
+</div>
+<pre id="code" tabindex="0" aria-label="Generated request"></pre>
+<div class="line"><button id="copy">Copy JSON</button><button id="save">Save file</button><output id="copied"></output></div>
+<p id="help"></p>
+<details><summary>Inspect the Actor schemas</summary>
+<label>Live build 1.0.3<select id="schema"><option value="input">Input schema</option><option value="output">Output links</option><option value="dataset">Dataset view</option><option value="row">Inferred row types</option></select></label>
+<pre id="definition" tabindex="0"></pre></details>
+</section>
+<section aria-labelledby="res">
+<h2 id="res">Which Berlin?</h2>
+<p id="origin">Three saved results from 24 Nov 2026. Editing the request leaves this sample unchanged.</p>
+<figure><svg id="map" viewBox="0 0 720 360" role="img" aria-label="World map showing the selected place">
+<defs><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#424451" stroke-width="1"/></pattern></defs>
+<path id="land" fill="#404653" fill-rule="evenodd"/>
+<rect width="720" height="360" fill="url(#grid)"/>
+<path id="cross" fill="none" stroke="#87c7ff" stroke-width="1" stroke-dasharray="4 4"/>
+<g id="dots"></g>
+<circle id="pin" r="7" stroke="#c5e6ff" stroke-width="2" fill="#2262a7"/>
+</svg><figcaption id="coords"></figcaption></figure>
+<label class="place">Selected place<select id="choice"></select></label>
+<div class="line"><button id="load">Open results</button><button id="export">Export GeoJSON</button><button id="restore" hidden>Restore sample</button></div>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<div role="status" id="feedback"></div>
+<h3>Result fields</h3>
+<label class="filter">Filter by name or type<input id="search" type="search" placeholder="Try timezone or number"></label>
+<p class="small" id="fields"></p>
+<table><thead><tr><th>Field</th><th>Type</th><th>Selected value</th></tr></thead><tbody id="values"></tbody></table>
+</section>
+</div>
+<footer>Place data from <a href="https://www.geonames.org/export/">GeoNames</a> (CC BY), normalized by the Actor. Map from <a href="https://www.naturalearthdata.com/">Natural Earth</a>. <a href="https://apify.com/benthepythondev/geonames-search-scraper/pricing">Check current pricing</a>.</footer>
+</main>
+<dialog id="dialog"><form method="dialog">
+<h2>Import request JSON</h2><label>Actor input<textarea rows="7" id="raw" spellcheck="false"></textarea></label>
+<p id="err" role="alert"></p>
+<div class="line"><button value="cancel" formnovalidate>Cancel</button><button value="apply">Use input</button></div>
+</form></dialog>
+<script>__SCRIPT__</script>
+</body></html>
